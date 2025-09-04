@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #6e8efb, #a777e3);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            width: 100%;
+            max-width: 440px;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+        
+        .header {
+            padding: 25px 30px 15px;
+            text-align: center;
+            border-bottom: 1px solid #f1f1f1;
+        }
+        
+        .header h1 {
+            color: #333;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .header p {
+            color: #777;
+            font-size: 14px;
+        }
+        
+        #formCadastro {
+            padding: 25px 30px;
+        }
+        
+        .input-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .input-group input {
+            width: 100%;
+            padding: 14px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: all 0.3s;
+        }
+        
+        .input-group input:focus {
+            outline: none;
+            border-color: #6e8efb;
+            box-shadow: 0 0 0 2px rgba(110, 142, 251, 0.2);
+        }
+        
+        button {
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        #jaTenho {
+            background-color: transparent;
+            color: #6e8efb;
+            border: 1px solid #6e8efb;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+        
+        #jaTenho:hover {
+            background-color: #6e8efb;
+            color: white;
+        }
+        
+        #formCadastro button[type="submit"] {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(to right, #6e8efb, #a777e3);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        
+        #formCadastro button[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(110, 142, 251, 0.4);
+        }
+        
+        .footer {
+            padding: 15px 30px 25px;
+            text-align: center;
+            color: #777;
+            font-size: 13px;
+        }
+        
+        .button-container {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                max-width: 100%;
+            }
+            
+            #jaTenho {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="button-container">
+        <a href="login.html">
+            <button id="jaTenho">Já tenho conta</button>
+        </a>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>Crie sua conta</h1>
+            <p>Preencha os dados abaixo para se cadastrar</p>
+        </div>
+        
+        <form id="formCadastro">
+            <div class="input-group">
+                <input type="text" id="nome" placeholder="Nome completo" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="text" id="login" placeholder="Login" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="senha" placeholder="Senha" required>
+            </div>
+            
+            <button type="submit">Cadastrar</button>
+        </form>
+        
+        <div class="footer">
+            <p>Ao se cadastrar, você concorda com nossos Termos de Uso e Política de Privacidade</p>
+        </div>
+    </div>
+
+    <script src="conexao.js"></script>
+</body>
+</html>

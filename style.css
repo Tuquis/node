@@ -1,0 +1,173 @@
+
+/* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container Principal */
+body > *:not(script) {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    padding: 30px;
+    position: relative;
+}
+
+/* Títulos */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Formulários */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Campos de Input */
+input {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #6e8efb;
+    box-shadow: 0 0 0 3px rgba(110, 142, 251, 0.2);
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+/* Botões */
+button {
+    padding: 15px;
+    background-color: #6e8efb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #5a7de4;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Botão "Já tenho conta" */
+#jaTenho {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+#jaTenho:hover {
+    background-color: #e4e4e4;
+}
+
+/* Mensagem de Login */
+#mensagemLogin {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.mensagem-erro {
+    background-color: #ffebee;
+    color: #d32f2f;
+}
+
+.mensagem-sucesso {
+    background-color: #e8f5e9;
+    color: #388e3c;
+}
+
+/* Lista de Tarefas */
+#listaTarefas {
+    margin-top: 20px;
+    list-style-type: none;
+}
+
+#listaTarefas li {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 4px solid #6e8efb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#listaTarefas li:hover {
+    background-color: #f1f1f1;
+}
+
+.tarefa-info {
+    flex: 1;
+}
+
+.tarefa-nome {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.tarefa-descricao {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.tarefa-horario {
+    color: #888;
+    font-size: 12px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+    
+    body > *:not(script) {
+        padding: 20px;
+    }
+    
+    input, button {
+        padding: 12px;
+    }
+}
